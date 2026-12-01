@@ -4,7 +4,7 @@
 
 ### B.Tech CSE student | Java & DSA | Python, ML and AI
 
-I’m a Computer Science and Engineering student interested in building practical software and learning how machine learning can solve real problems. I’m strengthening my Java and data structures foundations, exploring Python and ML/AI, and beginning to learn about Agentic AI.
+I’m a Computer Science and Engineering student interested in building practical software and learning how machine learning can solve real problems. I’m strengthening my Java and data structures foundations, exploring Python and AI/ML, and beginning to learn about Agentic AI.
 
 [GitHub](https://github.com/koti16) · [LeetCode solutions](https://github.com/koti16/LEETCODE.SLOUTIONS)
 
